@@ -74,13 +74,13 @@ print("\nEjercicio 4:")
 # Cuenta cuántas palabras en la lista empiezan con esa letra (sin diferenciar mayúsculas/minúsculas).
 print("\nEjercicio 5:")
 
-palabras = ["casa", "arbol", "sol", "elefante", "luna", "coche"]  
+# palabras = ["casa", "arbol", "sol", "elefante", "luna", "coche"]  
 
-letra = input("Introduce una letra: ").lower()
-contador = 0
+# letra = input("Introduce una letra: ").lower()
+# contador = 0
 
-for palabra in palabras :
-    if palabra[0].lower() == letra : 
-        contador += 1
+# for palabra in palabras :
+#     if palabra[0].lower() == letra : 
+#         contador += 1
 
-print(f"El número de palabras que empiezan con la letra '{letra}' es: {contador}")
+# print(f"El número de palabras que empiezan con la letra '{letra}' es: {contador}")
