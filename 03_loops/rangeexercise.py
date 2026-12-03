@@ -43,9 +43,9 @@ print("\nEjercicio 5:")
 # Imprime la tabla de multiplicar de ese número (del 1 al 10) usando un bucle for y range().
 print("\nEjercicio 6:")
 
-numero = int(input("Ingresa un numero :"))
+# numero = int(input("Ingresa un numero :"))
 
-for num in range(1, 11) :
-    resultado = num *  numero
-    print(f"{numero} * {num} = {resultado}")
+# for num in range(1, 11) :
+#     resultado = num *  numero
+#     print(f"{numero} * {num} = {resultado}")
  
