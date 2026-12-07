@@ -6,3 +6,18 @@ Importante: Solo se consideran los huevos de los dinosaurios carnívoros (T-Rex)
 Objetivo:
 Escribe una función en Python que reciba una lista de números enteros y devuelva la suma total de los huevos que pertenecen a los dinosaurios carnívoros (es decir, la suma de todos los números pares en la lista).
 """
+
+
+def sum_numeros_pares( lista : list[int] ) -> int : 
+
+    suma = 0 
+
+    # for number in lista : 
+    #     if number % 2 == 0 : 
+    #         suma += number
+
+    return sum([ pares for pares in lista if pares % 2 == 0])
+        
+    
+
+print(sum_numeros_pares([2,10,14,15,22,3]))
