@@ -10,7 +10,7 @@ Escribe una función en Python que reciba una lista de números enteros y devuel
 
 def sum_numeros_pares( lista : list[int] ) -> int : 
 
-    suma = 0 
+    # suma = 0 
 
     # for number in lista : 
     #     if number % 2 == 0 : 
